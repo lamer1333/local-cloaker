@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# env files (keep .env.example)
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+
+# uploads / tmp video
+*.mp4
+*.mov
+*.webm
+*.avi
+result-*.mp4
+test-*.mp4
+test-*.png
+mykingbet_nobg.png

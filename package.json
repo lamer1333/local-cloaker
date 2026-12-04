@@ -1,0 +1,15 @@
+{
+  "name": "local-cloaker",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "concurrently -n redirect,api,pipeline,spa -c cyan,green,magenta,yellow \"npm run dev -w packages/redirect-server\" \"npm run dev -w packages/cloak-api\" \"npm run dev -w packages/video-pipeline\" \"npm run dev -w packages/spa\"",
+    "seed": "node scripts/seed.mjs",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "typescript": "^5.4.0"
+  }
+}
